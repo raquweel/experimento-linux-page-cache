@@ -2,7 +2,7 @@
 
 ## Hardware e Software
 
-## Ambiente Experimental (Hardware e Software)
+## Ambiente Experimental 
 
 ### Hardware
 
