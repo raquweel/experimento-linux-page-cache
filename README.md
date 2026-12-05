@@ -7,15 +7,15 @@
 ### Hardware
 
 | Item | Utilizado |
-|---|---|---|
+|---|---|
 | **Processador (vCPUs)** | Intel® Core™ i7-2620M × 4 |
 | **Memória RAM** | 16 GB DDR3 1600 MT/s (2 x 8 GB) | 
 | **Armazenamento** | SSD SATA de 480 GB | 
 
 ### Sistema Operacional e Kernel
 
-| Item | Requisito | Utilizado |
-|---|---|---|
+| Item | Utilizado |
+|---|---|
 | **Distribuição** | Ubuntu Server (26.04.1 LTS) |
 | **Kernel Linux** | 7.0.0-43-generic |
 | **Controle de grupos** | cgroups v2 |
@@ -24,7 +24,7 @@
 ### Runtimes, Compiladores e Ferramentas
 
 | Item | Utilizado |
-|---|---|---|
+|---|---|
 | **Node.js** | v22.22.1 LTS |
 | **npm** | 9.2.0 |
 | **Compilador C/C++ (GCC)** | 15.2.0 |
