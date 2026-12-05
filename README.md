@@ -1,7 +1,5 @@
 # Impacto do Page Cache na Performance de Build e de Instalações de Dependências de Projetos de Software
 
-## Hardware e Software
-
 ## Ambiente Experimental 
 
 ### Hardware
